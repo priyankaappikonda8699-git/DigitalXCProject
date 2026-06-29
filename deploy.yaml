@@ -40,7 +40,7 @@ spec:
       serviceAccountName: ngnix-hello-world
       containers:
       - name: nginx-hello-container
-        image: nginxdemos/hello:latest
+        image: nginxdemos/hello:plain-text
         ports:
         - containerPort: 80
 
